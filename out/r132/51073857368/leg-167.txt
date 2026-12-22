@@ -1,0 +1,8 @@
+LEGIP 167 172.172.198.88
+LEG 167 ATT 0 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 167 ATT 1 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 167 ATT 2 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 167 ATT 3 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 167 ATT 4 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 167 ATT 5 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 167 ATT 6 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
