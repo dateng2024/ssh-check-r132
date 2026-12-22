@@ -1,0 +1,6 @@
+LEGIP 131 20.161.86.160
+LEG 131 ATT 0 DEN rc=255 dt=3.9 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 131 ATT 1 INC rc=255 dt=0.2 user=root OUT 
+LEG 131 ATT 2 DEN rc=255 dt=3.9 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 131 ATT 3 DEN rc=255 dt=3.9 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 131 ATT 4 DEN rc=255 dt=2.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
