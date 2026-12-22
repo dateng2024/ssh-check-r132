@@ -1,0 +1,9 @@
+LEGIP 102 48.217.229.189
+LEG 102 ATT 0 DEN rc=255 dt=3.7 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 102 ATT 1 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 102 ATT 2 INC rc=255 dt=0.2 user=deploy OUT kex_exchange_identification: read: Connection reset by peer
+LEG 102 ATT 3 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 102 ATT 4 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
+LEG 102 ATT 5 INC rc=255 dt=0.2 user=deploy OUT kex_exchange_identification: read: Connection reset by peer
+LEG 102 ATT 6 INC rc=255 dt=0.2 user=deploy OUT kex_exchange_identification: read: Connection reset by peer
+LEG 102 ATT 7 DEN rc=255 dt=3.6 user=deploy OUT deploy@92.113.34.9: Permission denied (publickey,password).
